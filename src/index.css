@@ -1,0 +1,105 @@
+@import "tailwindcss";
+
+:root {
+  --bg-canvas: #000000;
+  --card-base: #7c1414;
+  --card-deep: #5a0b0d;
+  --card-pattern: #921b1b;
+  --accent-pink: #ff3559;
+  --accent-pink-hover: #ff4b6b;
+  --accent-orange: #ff8a00;
+  --accent-orange-hover: #ff9c26;
+  --ink-primary: #ffffff;
+  --ink-soft: rgba(255, 240, 242, 0.84);
+  --font-display: 'Bricolage Grotesque', system-ui, sans-serif;
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: var(--bg-canvas);
+    color: var(--ink-primary);
+    font-family: var(--font-sans);
+    overflow-x: hidden;
+    min-height: 100dvh;
+    color-scheme: dark;
+  }
+
+  ::selection {
+    background: var(--accent-pink);
+    color: #ffffff;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--accent-orange);
+    outline-offset: 3px;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+/* Organic cherry-crimson surface texture inspired by the BILLIE reference card */
+.card-organic-surface {
+  background-color: var(--card-base);
+  background-image:
+    radial-gradient(ellipse 68% 42% at 15% 18%, rgba(168, 30, 34, 0.55) 0%, transparent 65%),
+    radial-gradient(ellipse 60% 48% at 88% 26%, rgba(90, 9, 12, 0.72) 0%, transparent 62%),
+    radial-gradient(ellipse 75% 52% at 24% 64%, rgba(154, 24, 29, 0.5) 0%, transparent 68%),
+    radial-gradient(ellipse 65% 45% at 80% 82%, rgba(74, 8, 10, 0.78) 0%, transparent 66%),
+    linear-gradient(168deg, var(--card-base) 0%, #6b1012 52%, var(--card-deep) 100%);
+}
+
+/* Smooth photo fade into the crimson card body (no harsh horizontal cut) */
+.portrait-mask-fade {
+  -webkit-mask-image: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 1) 0%,
+    rgba(0, 0, 0, 1) 66%,
+    rgba(0, 0, 0, 0.55) 84%,
+    rgba(0, 0, 0, 0) 100%
+  );
+  mask-image: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 1) 0%,
+    rgba(0, 0, 0, 1) 66%,
+    rgba(0, 0, 0, 0.55) 84%,
+    rgba(0, 0, 0, 0) 100%
+  );
+}
+
+/* 3D stage preservation — high perspective keeps text razor-sharp */
+.stage-perspective {
+  perspective: 2200px;
+  perspective-origin: 50% 48%;
+}
+
+.preserve-3d {
+  transform-style: flat;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+/* Custom thin dark scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #000000;
+}
+::-webkit-scrollbar-thumb {
+  background: #2b1214;
+  border-radius: 999px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
