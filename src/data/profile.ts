@@ -222,7 +222,7 @@ export const profileData: ProfileData = {
       title: 'Gel Cereja',
       tag: 'Nails',
       imageUrl:
-        'https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=640&q=80',
+        '/portfolio/gel-cereja.jpg',
     },
     {
       id: 'w2',
@@ -243,7 +243,7 @@ export const profileData: ProfileData = {
       title: 'Gel Cromado',
       tag: 'Nails',
       imageUrl:
-        'https://images.unsplash.com/photo-1519014816548-bf5fe059798b?auto=format&fit=crop&w=640&q=80',
+        '/portfolio/gel-cromado.jpg',
     },
   ],
   socials: [
