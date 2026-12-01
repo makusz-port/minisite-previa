@@ -19,13 +19,13 @@ interface FloatingEmojiSpec {
   delay: number
 }
 
-const FLUENT_BASE = 'https://cdn.jsdelivr.net/gh/microsoft/fluentui-emoji@main/assets'
+const APPLE_BASE = 'https://cdn.jsdelivr.net/gh/iamcal/emoji-data@master/img-apple-160'
 
 const FLOATING_EMOJIS: FloatingEmojiSpec[] = [
   {
     id: 'nail-polish',
-    src: `${FLUENT_BASE}/Nail%20polish/Default/3D/nail_polish_3d_default.png`,
-    alt: 'Esmalte 3D',
+    src: `${APPLE_BASE}/1f485.png`,
+    alt: 'Esmalte',
     positionClass: '-left-3 top-14 sm:-left-20 sm:top-16 md:-left-28 md:top-20 z-30',
     sizeClass: 'w-14 h-14 sm:w-20 sm:h-20 md:w-22 md:h-22',
     depth: 32,
@@ -36,22 +36,9 @@ const FLOATING_EMOJIS: FloatingEmojiSpec[] = [
     delay: 0.42,
   },
   {
-    id: 'sparkles',
-    src: `${FLUENT_BASE}/Sparkles/3D/sparkles_3d.png`,
-    alt: 'Brilhos 3D',
-    positionClass: 'left-4 -top-5 sm:-left-10 sm:-top-8 md:-left-14 md:-top-10 z-30',
-    sizeClass: 'w-11 h-11 sm:w-14 sm:h-14 md:w-16 md:h-16',
-    depth: 24,
-    floatY: -14,
-    floatX: -7,
-    rotate: 14,
-    duration: 2.5,
-    delay: 0.55,
-  },
-  {
     id: 'lipstick',
-    src: `${FLUENT_BASE}/Lipstick/3D/lipstick_3d.png`,
-    alt: 'Batom 3D',
+    src: `${APPLE_BASE}/1f484.png`,
+    alt: 'Batom',
     positionClass: '-left-3 top-[52%] sm:-left-22 sm:top-[48%] md:-left-32 md:top-[46%] z-30',
     sizeClass: 'w-12 h-12 sm:w-18 sm:h-18 md:w-20 md:h-20',
     depth: 28,
@@ -62,22 +49,9 @@ const FLOATING_EMOJIS: FloatingEmojiSpec[] = [
     delay: 0.62,
   },
   {
-    id: 'gem',
-    src: `${FLUENT_BASE}/Gem%20stone/3D/gem_stone_3d.png`,
-    alt: 'Diamante 3D',
-    positionClass: '-right-2 top-[44%] sm:-right-18 sm:top-[44%] md:-right-26 md:top-[42%] z-30',
-    sizeClass: 'w-11 h-11 sm:w-16 sm:h-16 md:w-18 md:h-18',
-    depth: 36,
-    floatY: -20,
-    floatX: 10,
-    rotate: -16,
-    duration: 2.9,
-    delay: 0.68,
-  },
-  {
     id: 'kiss',
-    src: `${FLUENT_BASE}/Kiss%20mark/3D/kiss_mark_3d.png`,
-    alt: 'Beijo 3D',
+    src: `${APPLE_BASE}/1f48b.png`,
+    alt: 'Beijo',
     positionClass: 'right-4 -bottom-4 sm:-right-10 sm:-bottom-8 md:-right-14 md:-bottom-10 z-30 hidden sm:block',
     sizeClass: 'w-12 h-12 sm:w-15 sm:h-15 md:w-17 md:h-17',
     depth: 26,
